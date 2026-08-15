@@ -1,0 +1,208 @@
+{
+    "Label": "TargetResponseTime",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-08-14T12:11:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12069067425992454
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:29:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.11172404681146778
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:46:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.002824
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:28:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.20431223919692398
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:27:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12445377414618317
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:26:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.13878414932418187
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:25:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.11286082545797457
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:43:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.002517
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:42:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.11176266646139028
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:41:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12841345604250265
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:23:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.1211614030785013
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:40:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12384460130194468
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:22:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.1251721637379764
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:21:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12147237417374952
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:39:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.10924674402184292
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:20:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.1273267027749346
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:37:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12421029929998835
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:19:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.10765144984446318
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:36:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.13816096918725107
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:35:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.13318382456780248
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:17:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12426199200951839
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:16:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.1305605172281324
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:34:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12105128638641026
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:15:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.12179428243857912
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:32:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.07996259503486788
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:14:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.1226325010220844
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:13:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.11878022252929694
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:30:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.1249782979403053
+            }
+        },
+        {
+            "Timestamp": "2026-08-14T12:12:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.1437821087803886
+            }
+        }
+    ]
+}

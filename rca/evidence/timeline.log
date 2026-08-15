@@ -1,0 +1,7 @@
+2026-08-15T10:57:20Z | Controlled incident started
+2026-08-15T11:54:47Z | Controlled incident started
+2026-08-15T11:59:50Z | 50-concurrent-request load started
+2026-08-15T12:00:36Z | 50-concurrent-request load started
+2026-08-15T12:20:21Z | 50-concurrent-request load started
+2026-08-15T12:20:44Z | 50-concurrent-request load started
+2026-08-15T12:36:07Z | CPU/load injection stopped; recovery started

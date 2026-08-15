@@ -1,0 +1,41 @@
+{
+    "Label": "mem_used_percent",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-08-15T12:23:00+02:00",
+            "Average": 21.630336599914784,
+            "Maximum": 21.636131231359183,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T12:28:00+02:00",
+            "Average": 21.629995739241586,
+            "Maximum": 21.633574776310184,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T12:33:00+02:00",
+            "Average": 21.64081806561568,
+            "Maximum": 21.646783127396677,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T12:38:00+02:00",
+            "Average": 21.64192586280358,
+            "Maximum": 21.64380059650618,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T12:43:00+02:00",
+            "Average": 21.648572645930976,
+            "Maximum": 21.66340008521517,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T12:18:00+02:00",
+            "Average": 21.58099701746911,
+            "Maximum": 21.612697060076695,
+            "Unit": "Percent"
+        }
+    ]
+}

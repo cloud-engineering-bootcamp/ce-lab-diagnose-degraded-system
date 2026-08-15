@@ -2,7 +2,7 @@
 
 **Repository:** [https://github.com/cloud-engineering-bootcamp/ce-lab-diagnose-degraded-system](https://github.com/cloud-engineering-bootcamp/ce-lab-diagnose-degraded-system)
 
-**Activity Type:** Individual  
+**Activity Type:** Individual
 **Estimated Time:** 60 minutes
 
 ## Learning Objectives
@@ -20,6 +20,7 @@ Investigate a degraded system using monitoring data, identify the root cause, an
 **Scenario:** Your production web application is experiencing high latency. Users are complaining about slow page loads. Your manager has asked you to investigate and write an RCA.
 
 **Success Criteria:**
+
 - Systematic investigation using RED/USE methods
 - Root cause identified with evidence
 - Professional RCA document written
@@ -34,31 +35,37 @@ Create a **public** GitHub repository named `ce-lab-system-diagnosis-rca` contai
 ### Required Files
 
 **1. README.md**
+
 - Investigation summary
 - Key findings
 - Timeline of discovery
 
 **2. RCA Document** (`rca/`)
+
 - `root-cause-analysis.md` - Complete RCA following template
 - `investigation-notes.md` - Your investigation process
 - `evidence/` - Screenshots and data supporting your findings
 
 **3. Metrics Analysis** (`analysis/`)
+
 - `red-method-analysis.md` - RED method findings
 - `use-method-analysis.md` - USE method findings
 - `correlation-analysis.md` - Patterns observed
 
 **4. Proposals** (`proposals/`)
+
 - `immediate-fix.md` - Quick mitigation strategy
 - `long-term-fix.md` - Permanent solution
 - `prevention.md` - How to prevent recurrence
 
 **5. Screenshots** (`screenshots/`)
+
 - Dashboard showing the issue
 - Metrics that led to root cause
 - Before/after if you implement fix
 
 ### Repository Structure
+
 ```
 ce-lab-system-diagnosis-rca/
 ├── README.md
@@ -107,12 +114,14 @@ We'll simulate a database connection pool exhaustion:
 **Option B: Use Your Own System**
 
 If you have a running system, you can:
+
 1. Identify an existing performance issue
 2. Or artificially create one (memory leak, CPU spike, etc.)
 
 ### Part 2: Investigation - RED Method (15 min)
 
 **RED Framework:**
+
 - **R**ate: Request volume
 - **E**rrors: Error count/rate
 - **D**uration: Latency
@@ -120,6 +129,7 @@ If you have a running system, you can:
 **Investigation Steps:**
 
 **1. Check Rate:**
+
 ```bash
 # Get request rate from CloudWatch
 aws cloudwatch get-metric-statistics \
@@ -138,6 +148,7 @@ echo "- During incident: 1,500 requests/min (3x increase)" >> analysis/red-metho
 ```
 
 **2. Check Errors:**
+
 ```bash
 # Get error rate
 aws cloudwatch get-metric-statistics \
@@ -158,6 +169,7 @@ echo "- During incident: 5.0% error rate (50x increase)" >> analysis/red-method-
 ```
 
 **3. Check Duration (Latency):**
+
 ```bash
 # Get P95 latency
 aws cloudwatch get-metric-statistics \
@@ -175,6 +187,7 @@ echo "- During incident: 5,000ms (16x increase)" >> analysis/red-method-analysis
 ```
 
 **RED Method Summary:**
+
 ```markdown
 # RED Method Analysis
 
@@ -201,6 +214,7 @@ Primary symptom: High latency (16x increase)
 ### Part 3: Investigation - USE Method (15 min)
 
 **USE Framework (for resources):**
+
 - **U**tilization: % busy
 - **S**aturation: Queued work
 - **E**rrors: Error events
@@ -228,6 +242,7 @@ echo "- **Status: OK**" >> analysis/use-method-analysis.md
 ```
 
 **Check Memory:**
+
 ```bash
 # Memory utilization
 aws cloudwatch get-metric-statistics \
@@ -248,6 +263,7 @@ echo "- **Status: OK**" >> analysis/use-method-analysis.md
 ```
 
 **Check Database Connections (Custom Metric):**
+
 ```bash
 # Database connection pool usage
 aws cloudwatch get-metric-statistics \
@@ -267,6 +283,7 @@ echo "- **Status: ⚠️ EXHAUSTED**" >> analysis/use-method-analysis.md
 ```
 
 **USE Method Summary:**
+
 ```markdown
 # USE Method Summary
 
@@ -356,6 +373,7 @@ DB_CONNECTION_POOL_SIZE = 50  # Was: 20
 ```
 
 ### Verification
+
 - Latency P95 dropped from 5,000ms to 400ms within 5 minutes
 - Error rate decreased from 5% to 0.2%
 - Connection pool utilization: 60% (healthy headroom)
@@ -363,6 +381,7 @@ DB_CONNECTION_POOL_SIZE = 50  # Was: 20
 ## Lessons Learned
 
 ### What Went Well ✅
+
 - Alerts triggered immediately (within 1 minute)
 - On-call engineer responded quickly (5 minutes)
 - Systematic RED/USE methodology led to root cause
@@ -370,6 +389,7 @@ DB_CONNECTION_POOL_SIZE = 50  # Was: 20
 - Mitigation applied quickly (10 minutes to identify, 5 to fix)
 
 ### What Went Wrong ❌
+
 - No capacity planning for marketing campaigns
 - Connection pool not monitored (no alerts)
 - No auto-scaling configured
@@ -379,16 +399,19 @@ DB_CONNECTION_POOL_SIZE = 50  # Was: 20
 ## Action Items
 
 ### Immediate (Week 1)
-- [x] Increase connection pool to 50 (DONE)
+
+- [X] Increase connection pool to 50 (DONE)
 - [ ] Add CloudWatch alarm for connection pool > 80% (Owner: Sarah, Due: Jan 25)
 - [ ] Document connection pool sizing (Owner: Mike, Due: Jan 22)
 
 ### Short-term (Month 1)
+
 - [ ] Implement auto-scaling for connection pool (Owner: Mike, Due: Feb 5)
 - [ ] Load test with 5x normal traffic (Owner: Team, Due: Feb 10)
 - [ ] Create runbook for connection pool issues (Owner: Alex, Due: Jan 30)
 
 ### Long-term (Quarter 1)
+
 - [ ] Establish engineering review process for marketing campaigns (Owner: Manager, Due: Feb 15)
 - [ ] Implement capacity planning framework (Owner: Team, Due: Mar 1)
 - [ ] Add auto-scaling dashboard widget (Owner: Sarah, Due: Feb 5)
@@ -409,6 +432,7 @@ DB_CONNECTION_POOL_SIZE = 50  # Was: 20
 - Incident Slack Thread: [Link]
 - Runbook: [Link]
 - Related Incidents: None
+
 ```
 
 ### Part 5: Propose Fixes (10 min)
@@ -432,15 +456,19 @@ DB_CONNECTION_TIMEOUT = 30
 ```
 
 ## Verification
+
 - Monitor connection pool utilization
 - Should be < 80% during peak traffic
 - Test with load test
 
 ## Risk
+
 Low - More connections = slightly more memory usage
 
 ## Rollback
+
 Reduce back to 20 if memory issues appear
+
 ```
 
 **Long-term Fix:**
@@ -461,11 +489,11 @@ class DynamicConnectionPool:
         self.min_connections = 20
         self.max_connections = 100
         self.current_connections = 20
-    
+  
     def scale_based_on_traffic(self, current_traffic):
         target = current_traffic / 20  # 20 requests per connection
         target = max(self.min_connections, min(target, self.max_connections))
-        
+    
         if target > self.current_connections:
             self.expand_pool(target)
         elif target < self.current_connections * 0.7:
@@ -473,18 +501,22 @@ class DynamicConnectionPool:
 ```
 
 ## Benefits
+
 - Handles traffic spikes automatically
 - Reduces cost during low traffic
 - No manual intervention needed
 
 ## Monitoring
+
 - Add CloudWatch metric: ConnectionPoolSize
 - Alert if auto-scaling fails
 
 ## Testing Plan
+
 1. Load test with varying traffic (100-2000 req/min)
 2. Verify pool scales up/down correctly
 3. Ensure no connection leaks
+
 ```
 
 ### Part 6: Document Lessons Learned (5 min)
@@ -522,23 +554,46 @@ class DynamicConnectionPool:
 Answer these in your README:
 
 1. **Why use RED method first, then USE method?**
-   - Hint: Services vs resources
 
+   **RED examines the service from the user's perspective** : request rate, errors and duration.
+
+   Once RED confirms that the service is degraded, **USE examines the underlying resources** to determine which infrastructure component is responsible.
+
+   So:
+
+   <pre class="overflow-visible! px-0!" data-start="22866" data-end="22930"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-(--code-block-surface) corner-superellipse/1.1 overflow-clip rounded-3xl [--code-block-surface:var(--bg-elevated-secondary)] dark:[--code-block-surface:var(--composer-surface-primary)] lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex h-full min-h-0 max-w-full"><div id="8f87235e-ebfd-42a2-b6d7-0fb2292fa06e:68:editor" dir="ltr" class="Rx43rG_codemirror z-10 flex h-full min-h-0 w-full flex-col items-stretch"><div class="cm-editor ͼ1 ͼ2 ͼd ͼr"><div class="cm-announced" aria-live="polite"></div><div tabindex="-1" class="cm-scroller"><div spellcheck="false" autocorrect="off" autocapitalize="off" writingsuggestions="false" translate="no" contenteditable="false" class="cm-content" role="textbox" aria-multiline="true" aria-readonly="true" aria-label="Edit code"><div class="cm-line">RED → What is happening?</div><div class="cm-line"><br/></div><div class="cm-line">USE → Why is it happening?</div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></pre>
 2. **How did correlation help identify root cause?**
-   - Hint: Traffic spike + connection pool exhaustion
 
+   The latency increase occurred during the same time period as the CPU spike. At the same time:
+
+   <pre class="overflow-visible! px-0!" data-start="23078" data-end="23173"><div class="relative w-full mt-4 mb-1"><div class=""><div class="contents"><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-(--code-block-surface) corner-superellipse/1.1 overflow-clip rounded-3xl [--code-block-surface:var(--bg-elevated-secondary)] dark:[--code-block-surface:var(--composer-surface-primary)] lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"></div><div class="relative"><div class="pe-11 pt-3"><div class="relative z-0 flex h-full min-h-0 max-w-full"><div id="8f87235e-ebfd-42a2-b6d7-0fb2292fa06e:69:editor" dir="ltr" class="Rx43rG_codemirror z-10 flex h-full min-h-0 w-full flex-col items-stretch"><div class="cm-editor ͼ1 ͼ2 ͼd ͼr"><div class="cm-announced" aria-live="polite"></div><div tabindex="-1" class="cm-scroller"><div spellcheck="false" autocorrect="off" autocapitalize="off" writingsuggestions="false" translate="no" contenteditable="false" class="cm-content" role="textbox" aria-multiline="true" aria-readonly="true" aria-label="Edit code"><div class="cm-line">CPU     ↑↑</div><div class="cm-line">Latency ↑↑</div><div class="cm-line">Traffic ↑</div><div class="cm-line">Memory  relatively stable</div><div class="cm-line">Disk    relatively stable</div></div></div></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></div></pre>
+
+   That pattern strongly supported CPU saturation as the cause.
 3. **What's the difference between immediate and long-term fixes?**
-   - Hint: Quick mitigation vs permanent solution
 
+   - Immediate: restore service as quickly and safely as possible.
+   - Long-term: change the architecture so the problem is less likely to recur.
 4. **Why write RCA even after issue is resolved?**
-   - Hint: Learn and prevent recurrence
 
+   - Because recovery answers: How do we restore service?
+   - RCA answers: Why did it happen, what did we learn, and how do we stop it happening again
 5. **How do you determine severity (P0, P1, P2)?**
-   - Hint: Impact to users and revenue
+
+   Severity should reflect factors such as:
+
+   - number of users affected
+   - magnitude of degradation
+   - complete outage vs partial degradation
+   - business/revenue impact
+   - duration
+   - security/data impact
+   - availability of workarounds
+   - For your controlled lab, I'd describe it as a simulated P2-style degradation, unless your instructor specifically requires the supplied P1 terminology.
 
 ## Bonus Challenges
 
 **+5 points each:**
+
 - [ ] Create a runbook for this type of incident
 - [ ] Implement the immediate fix and show results
 - [ ] Design monitoring dashboard for database metrics
