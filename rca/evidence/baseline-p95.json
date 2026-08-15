@@ -1,0 +1,12 @@
+{
+    "Label": "TargetResponseTime",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-08-14T12:04:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.002045
+            }
+        }
+    ]
+}

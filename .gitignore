@@ -1,1 +1,6 @@
 *.pem
+.lab-env
+*.pid
+__pycache__/
+.venv/
+venv/

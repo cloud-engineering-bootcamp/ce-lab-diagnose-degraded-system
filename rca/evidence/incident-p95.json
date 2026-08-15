@@ -1,0 +1,159 @@
+{
+    "Label": "TargetResponseTime",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-08-15T14:25:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.028527222129464052
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:07:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.07604671539005418
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:24:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.02506813248287449
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:06:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.08292231074607904
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:32:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.00163
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:05:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.07925394004261643
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:04:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.07702308346012027
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:22:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.028980671233636197
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:21:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.026708054360759875
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:03:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.08089374991676096
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:20:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.04081459526601368
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:02:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.07621547602085751
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:19:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.025284307814760713
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:28:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.0285042158678669
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:10:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.03507899291522924
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:01:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.07911921026377007
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:09:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.03049444236153758
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:27:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.02999198591136067
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:00:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.07464373684945848
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:26:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.028566325832078184
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:08:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.048952657935528505
+            }
+        },
+        {
+            "Timestamp": "2026-08-15T14:17:00+02:00",
+            "Unit": "Seconds",
+            "ExtendedStatistics": {
+                "p95": 0.00184
+            }
+        }
+    ]
+}

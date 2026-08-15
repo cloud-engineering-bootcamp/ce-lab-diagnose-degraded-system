@@ -1,0 +1,41 @@
+{
+    "Label": "disk_used_percent",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-08-15T11:43:00+02:00",
+            "Average": 27.241192265837412,
+            "Maximum": 27.243704670232482,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T11:48:00+02:00",
+            "Average": 27.235599518889,
+            "Maximum": 27.2411537615555,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T11:53:00+02:00",
+            "Average": 27.216385882212514,
+            "Maximum": 27.21675167289072,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T11:58:00+02:00",
+            "Average": 27.217252228555644,
+            "Maximum": 27.219061929805733,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T12:03:00+02:00",
+            "Average": 27.222758340869746,
+            "Maximum": 27.223008618702206,
+            "Unit": "Percent"
+        },
+        {
+            "Timestamp": "2026-08-15T11:38:00+02:00",
+            "Average": 27.239603964208346,
+            "Maximum": 27.23980611168841,
+            "Unit": "Percent"
+        }
+    ]
+}

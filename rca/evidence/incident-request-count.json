@@ -1,0 +1,205 @@
+{
+    "Label": "RequestCount",
+    "Datapoints": [
+        {
+            "Timestamp": "2026-08-15T13:54:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:29:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:11:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:28:00+02:00",
+            "Sum": 4498.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:10:00+02:00",
+            "Sum": 2300.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:27:00+02:00",
+            "Sum": 4900.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:09:00+02:00",
+            "Sum": 6850.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:26:00+02:00",
+            "Sum": 6450.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:08:00+02:00",
+            "Sum": 8990.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:16:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T13:58:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:33:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:15:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T13:57:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:32:00+02:00",
+            "Sum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:14:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T13:56:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:31:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:13:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T13:55:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:30:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:12:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:03:00+02:00",
+            "Sum": 7519.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:20:00+02:00",
+            "Sum": 1701.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:02:00+02:00",
+            "Sum": 6984.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:19:00+02:00",
+            "Sum": 699.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:01:00+02:00",
+            "Sum": 5619.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:18:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:00:00+02:00",
+            "Sum": 3298.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:17:00+02:00",
+            "Sum": 1.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T13:59:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:25:00+02:00",
+            "Sum": 4203.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:07:00+02:00",
+            "Sum": 8610.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:24:00+02:00",
+            "Sum": 2098.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:06:00+02:00",
+            "Sum": 8008.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:23:00+02:00",
+            "Sum": 0.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:05:00+02:00",
+            "Sum": 8143.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:22:00+02:00",
+            "Sum": 2389.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:04:00+02:00",
+            "Sum": 5349.0,
+            "Unit": "Count"
+        },
+        {
+            "Timestamp": "2026-08-15T14:21:00+02:00",
+            "Sum": 4860.0,
+            "Unit": "Count"
+        }
+    ]
+}
